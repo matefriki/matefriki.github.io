@@ -8,8 +8,99 @@ author_profile: true
 
 ## Conference and Journal Papers ##
 
-Years: [2026](#2026)・[2025](#2025)・[2024](#2024)・[2023](#2023)・[2022](#2022)
+Years: [2027](#2027)・[2026](#2026)・[2025](#2025)・[2024](#2024)・[2023](#2023)・[2022](#2022)
 
+
+### 2027 ###
+---
+
+<!-- <details>
+<summary> 
+<strong style="color:#52adc8">Neural Certificate Distillation</strong> <br>
+ William Bailkoski, Filip Cano, Mirco Giacobbe, Thomas A. Henzinger, Konstantin Kueffner.
+<br>
+ AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2027.
+<a href="https://arxiv.org/pdf/2608.03662"
+style="text-decoration: none;">
+<img src="./../images/pdf-svg.svg" width=16em title="pdf"/>
+</a>
+</summary>
+<br>
+<div style="margin-left: 2em">
+<strong> Abstract: </strong>
+
+<br>
+<br>
+<details><summary>BibTex:</summary>
+<pre>
+@inproceedings{cano2026shielding,
+  title={Shielding for Higher-Order Safety},
+  author={Filip Cano and Thomas A. Henzinger and Konstantin Kueffner},
+  booktitle = {International Conference on Runtime Verification {RV} 2026},
+  year={2026}
+}
+
+</pre>
+</details>
+</div>
+</details>
+
+---
+
+<details>
+<summary> 
+<strong style="color:#52adc8">Expert-Modulated Safety Shields</strong> <br>
+ Filip Cano, Thomas A. Henzinger, Konstantin Kueffner.
+<br>
+ AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2027.
+<a href="https://arxiv.org/pdf/2608.03662"
+style="text-decoration: none;">
+<img src="./../images/pdf-svg.svg" width=16em title="pdf"/>
+</a>
+</summary>
+<br>
+<div style="margin-left: 2em">
+<strong> Abstract: </strong>
+Safety shields are runtime enforcement mechanisms that restrict the actions of a controller to guarantee safety. Classical shields are usually synthesized for state predicates: the current physical state is either safe or unsafe, and the shield disables precisely those actions that can force the system into an unsafe state in the future. In many cyber-physical applications this view is too coarse. A vehicle approaching an obstacle should not only avoid collision, but also respect speed regulations, force limits induced by acceleration, and jerk limits to prevent injuries. From a physical perspective, these requirements are predicated over the derivatives of the state. This paper develops a finite-state safety-game construction for such high-order smoothness constraints. We define differential safety properties using finite differences over a discretized state space, characterise their expressiveness, and reduce shield synthesis to an ordinary safety game over a history state space. We give a synthesis algorithm whose shields store exactly k past states for properties of order k and prove that this memory is necessary. We describe an iterative synthesis procedure for a maximally permissive shield that operates over hierarchies of derivative constraints. The algorithm solves constraints iteratively in increasing order and uses the solution at each iteration to prune the state space for the next constraint. This makes shield synthesis more efficient in practice, as the algorithm refrains from exploring large regions of the state space that are known to be unsafe. 
+<br>
+<br>
+<details><summary>BibTex:</summary>
+<pre>
+@inproceedings{cano2026shielding,
+  title={Shielding for Higher-Order Safety},
+  author={Filip Cano and Thomas A. Henzinger and Konstantin Kueffner},
+  booktitle = {International Conference on Runtime Verification {RV} 2026},
+  year={2026}
+}
+
+</pre>
+</details>
+</div>
+</details>
+
+
+--- -->
+
+<details>
+<summary> 
+<strong style="color:#52adc8">Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs
+</strong> <br>
+ Amartya Hatua, Filip Cano, Badri Narayan Subudhi.
+<br>
+Findings of the European Chapter of the Association of Computational Linguistics (<strong>EACL</strong>) 2027 (accepted/to appear).
+<a href="https://arxiv.org/abs/2611.35253"
+style="text-decoration: none;">
+<img src="./../images/pdf-svg.svg" width=16em title="pdf"/>
+</a>
+</summary>
+<br>
+<div style="margin-left: 2em">
+<strong> Abstract: </strong>
+Machine unlearning aims to remove targeted knowledge from language models while preserving retained capabilities. This paper studies how sparse autoencoder (SAE) design choices of dictionary size and layer placement affect SAE-guided unlearning and mechanistic interpretability. With ''task of ficticious unlearning for LLMs'' (TOFU) as our benchmark, we train SAEs across layers and dictionary sizes from 4K to 64K for GPT-2 Small, Medium, Large, and Llama 3.2 1B, then suppress features most specific to forget examples during inference. Results show that dictionary size has a scale-dependent effect: larger dictionaries substantially improve forget–retain selectivity in larger models, but provide little or no benefit for smaller models. This pattern aligns with interpretability measurements, where larger dictionaries reduce feature overlap in large models. Layer choice also affects unlearning, but no consistent cross-model pattern arises.
+<br>
+<br>
+</div>
+</details>
 
 ### 2026 ###
 ---
@@ -55,7 +146,7 @@ author = {Haritz Odriozola-Olalde and Filip Cano and Bettina Könighofer and Nes
 </strong> <br>
  Léonard Brice, Filip Cano, Krishnendu Chatterjee, Thomas A. Henzinger, Stefanie Muroya.
 <br>
-Neural Information Processing Systems (<strong>NeurIPS</strong>) 2026 (accepted/to appear).
+Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>) 2026.
 <a href="https://arxiv.org/abs/2605.07537"
 style="text-decoration: none;">
 <img src="./../images/pdf-svg.svg" width=16em title="pdf"/>
